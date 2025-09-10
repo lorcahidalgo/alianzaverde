@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio - Alianza Verde Popular</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-sans text-gray-800">
+
+  <!-- Header -->
+  <header class="bg-green-700 text-white">
+    <nav class="container mx-auto flex justify-between items-center p-4">
+      <h1 class="text-xl font-bold">Alianza Verde Popular</h1>
+      <button id="menu-btn" class="md:hidden text-2xl focus:outline-none">☰</button>
+      <ul id="menu" class="hidden md:flex space-x-6">
+        <li><a href="index.html" class="hover:underline">Inicio</a></li>
+        <li><a href="quienes.html" class="hover:underline">Quiénes Somos</a></li>
+        <li><a href="principios.html" class="hover:underline">Declaración de Principios</a></li>
+        <li><a href="transparencia.html" class="hover:underline">Transparencia</a></li>
+        <li><a href="noticias.html" class="hover:underline">Noticias</a></li>
+      </ul>
+    </nav>
+    <div id="mobile-menu" class="hidden md:hidden bg-green-600">
+      <ul class="flex flex-col space-y-2 p-4">
+        <li><a href="index.html" class="block hover:underline">Inicio</a></li>
+        <li><a href="quienes.html" class="block hover:underline">Quiénes Somos</a></li>
+        <li><a href="principios.html" class="block hover:underline">Declaración de Principios</a></li>
+        <li><a href="transparencia.html" class="block hover:underline">Transparencia</a></li>
+        <li><a href="noticias.html" class="block hover:underline">Noticias</a></li>
+      </ul>
+    </div>
+  </header>
+
+
+  <!-- Contenido -->
+  <main class="container mx-auto py-12">
+
+<section class="grid md:grid-cols-2 gap-0 items-stretch mb-2"> 
+  <!-- Columna de texto -->
+  <div class="bg-[#baf875] p-20 flex flex-col justify-center">
+    <p class="text-5xl font-bold leading-none">PARTIDO</p>
+    <p class="text-8xl font-bold leading-none">Alianza <br> Verde Popular</p>
+  </div>
+
+  <!-- Columna de imagen -->
+  <div class="bg-[#baf875] flex items-center justify-center p-0">
+    <img src="assets/logo-gente.png" alt="Imagen inicio" class="max-w-md w-full h-auto">
+  </div>
+</section>
+
+    <section class="bg-green-100 p-6 rounded-lg mb-12">
+      <h2 class="text-4xl font-sans mb-4">QUERIDOS AMIGOS Y AMIGAS.</h2>
+      <div class="grid md:grid-cols-2 gap-6 items-center">
+        <div>
+          <img src="assets/logo.png" alt="Amigos" class="rounded-lg shadow">
+        </div>
+        <div>
+          <p>El Partido Alianza Verde Popular es una comunidad de ciudadanos que se articulan en torno al desarrollo participativo y transversal de la democracia, donde su eje fundamental es la necesidad de unirnos para mejorar nuestra sociedad en torno al respeto por los animales, nuestro ecosistema, y la inmensa diversidad de voces y ciudadanos que buscan cambios estructurales en las necesidades del Chile de hoy, como lo son la seguridad, justicia, equidad, entre otros.
+
+Nuestro planeta enfrenta desafíos sin precedentes, entre los cuales hay pérdida de biodiversidad, contaminación y un cambio climático que amenaza el equilibrio de nuestro ecosistema y el bienestar de los animales. Pero aquí está la verdad: ¡tenemos el poder de generar cambios!
+
+Construyamos entre todos y todas, políticas sólidas de conservación y bienestar, promoviendo la educación y la conciencia ambiental, compartiendo información y haciendo de la protección animal y el ecosistema una prioridad en nuestra agenda colectiva, recordando que la protección de los animales no es un tema político, sino un llamado a la compasión y la justicia donde todos y todas somos responsables de cuidar y preservar nuestro entorno natural.
+
+Te invitamos a ser agentes del cambio que este mundo necesita y unámonos en esta causa irrefutablemente importante para mejorar la calidad de vida de nuestras comunidades, entornos, animales, especies y ecosistema..</p>
+        </div>
+      </div>
+    </section>
+
+  <section class="max-w-6xl mx-auto py-12 px-6">
+  <h2 class="text-2xl font-bold mb-6">Noticias</h2>
+  <div class="grid md:grid-cols-3 gap-6">
+    <a href="noticias.html#noticia1" 
+       class="block p-6 bg-orange-100 rounded-lg shadow hover:shadow-lg transition">
+      <h3 class="text-xl font-semibold">ESCRUTINIO PLEBISCITO INTERNO 06 DE ABRIL DE 2025 TRICEL PARTIDO ALIANZA VERDE POPULAR</h3>
+      <p class="text-sm text-gray-600 mt-2">Ver más →</p>
+    </a>
+    <a href="noticias.html#noticia2" 
+       class="block p-6 bg-amber-100 rounded-lg shadow hover:shadow-lg transition">
+      <h3 class="text-xl font-semibold">RESULTADO PRELIMINAR PLEBISCITO 6 DE ABRIL</h3>
+      <p class="text-sm text-gray-600 mt-2">Ver más →</p>
+    </a>
+    <a href="noticias.html#noticia3" 
+       class="block p-6 bg-yellow-100 rounded-lg shadow hover:shadow-lg transition">
+      <h3 class="text-xl font-semibold">TRIBUNAL SUPREMO DICTA NORMAS PLEBISCITO 6 DE ABRIL</h3>
+      <p class="text-sm text-gray-600 mt-2">Ver más →</p>
+    </a>
+  </div>
+</section>
+
+   <section class="bg-sky-100 p-6 rounded-lg mb-12">
+  <h2 class="text-2xl font-bold mb-4">¿Qué buscamos?</h2>
+  <div class="grid md:grid-cols-2 gap-6 items-center">
+    <div>
+      <img src="assets/medio.png" alt="Objetivos" class="rounded-lg shadow">
+    </div>
+    <div>
+      <p>Procuramos organizarnos para generar el contexto y las condiciones que faciliten el camino hacia una Constitución Política ecológica que garantice el respeto hacia el ser humano a través de la protección del medio ambiente y los animales, impulsando acciones e iniciativas capaces de generar e incentivar la participación de las y los ciudadanos de forma democrática y equitativa.</p>
+    </div>
+  </div>
+</section>
+
+<section class="text-center">
+  <img src="https://via.placeholder.com/800x400" alt="Imagen grande" class="mx-auto rounded-lg shadow">
+  <div class="mt-6">
+    <a href="#"
+       class="inline-block bg-green-600 hover:bg-sky-400 text-white font-bold py-2 px-6 rounded-lg shadow transition-colors duration-300">
+       Denuncia Ambiental (Formulario)
+    </a>
+  </div>
+</section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-green-700 text-white py-6 text-center">
+    <div class="flex justify-center space-x-6 mb-2">
+      <a href="https://www.facebook.com/AlianzaVerdePopular" target="_blank" class="hover:text-gray-300" aria-label="Facebook">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 inline" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M22 12c0-5.522-4.477-10-10-10S2 6.478 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987H8.078v-2.89h2.36V9.797c0-2.337 1.393-3.626 3.523-3.626 1.021 0 2.09.183 2.09.183v2.29h-1.178c-1.163 0-1.525.723-1.525 1.463v1.757h2.59l-.414 2.89h-2.176v6.987C18.343 21.128 22 16.991 22 12z"/>
+        </svg>
+      </a>
+      <a href="https://www.instagram.com/partido_animalista_chile/" target="_blank" class="hover:text-gray-300" aria-label="Instagram">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 inline" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5a4.25 4.25 0 0 0 4.25-4.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5zm8.75 2a.75.75 0 0 1 .743.648l.007.102v1.5a.75.75 0 0 1-1.493.102L15.75 7.75v-1.5a.75.75 0 0 1 .75-.75zm-4.25 2.25a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z"/>
+        </svg>
+      </a>
+    </div>
+    <p>&copy; 2025 Alianza Verde Popular. Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- Script menú móvil -->
+  <script>
+    const menuBtn = document.getElementById("menu-btn");
+    const mobileMenu = document.getElementById("mobile-menu");
+    menuBtn.addEventListener("click", () => {
+      mobileMenu.classList.toggle("hidden");
+    });
+  </script>
+</body>
+</html>
